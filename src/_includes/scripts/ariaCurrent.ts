@@ -16,7 +16,7 @@ export function ariaCurrent(selector = "a"): void {
       if (target.origin === origin && target.pathname === pathname) {
         link.ariaCurrent = "page";
       }
-    } catch (_error) {
+    } catch {
       continue;
     }
   }
