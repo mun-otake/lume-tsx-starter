@@ -4,7 +4,7 @@ Lume/TSX Static Site Development Environment
 
 ## Task
 
-Requires [Node.js](https://nodejs.org/) 24+ and [pnpm](https://pnpm.io/). You can install them via a
+Requires [Node.js](https://nodejs.org/) 26+ and [pnpm](https://pnpm.io/). You can install them via a
 version manager such as [mise](https://mise.jdx.dev/). Run `pnpm install` first.
 
 ```sh
