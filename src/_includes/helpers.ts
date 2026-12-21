@@ -33,7 +33,7 @@ const HTML_ATTRIBUTES = new Set([
  */
 export const useAttrs = (props: Partial<Lume.Data>, tagName?: string, omitKeys: string[] = []) => {
   const attrs: Record<string, unknown> = {};
-  const omitSet = new Set([...omitKeys]);
+  const omitSet = new Set(omitKeys);
 
   const allowedAttributes =
     tagName && bcd.html.elements[tagName]
