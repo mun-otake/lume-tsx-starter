@@ -35,7 +35,7 @@
     "@lumeland/plugin-svgo": "^1.0.0",
     "@lumeland/plugin-transform-images": "^1.1.0",
     "@lumeland/ssx": "^0.1.16",
-    "@mdn/browser-compat-data": "^8.1.13",
+    "@mdn/browser-compat-data": "^8.1.14",
     "browserslist": "^4.29.6",
     "clsx": "^2.1.1",
     "image-size": "2.4.0",
@@ -49,7 +49,7 @@
     "stylelint": "^18.2.0",
     "stylelint-config-recess-order": "^7.10.2",
     "stylelint-config-recommended": "^19.1.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=24"
