@@ -2,7 +2,7 @@ This file provides guidance to coding agents when working with code in this repo
 
 ## Runtime
 
-Lume 4 on Node.js (>= 24), managed with pnpm. Use `pnpm`, not `npm install`.
+Lume 4 on Node.js (>= 26), managed with pnpm. Use `pnpm`, not `npm install`.
 
 ## Commands
 
