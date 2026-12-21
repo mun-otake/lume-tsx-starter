@@ -6,7 +6,7 @@
 @import "styles/variables.css" layer(config);
 @import "styles/inline-images.css" layer(config);
 
-@import "npm:@acab/reset.css" layer(reset);
+@import "styles/reset.css" layer(reset);
 @import "styles/base.css" layer(reset);
 @import "styles/typography.css" layer(reset);
 

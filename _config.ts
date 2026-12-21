@@ -45,6 +45,8 @@ const site = lume({
 site.add("/assets", "/assets");
 site.copy("/_static", "/");
 site.ignore("README.md", "CHANGELOG.md", "node_modules");
+// CSS の @import は src 内しか解決できないため、npm パッケージを _includes にマップする
+site.remote("/_includes/styles/reset.css", import.meta.resolve("@acab/reset.css"));
 
 /**
  * Plugins
