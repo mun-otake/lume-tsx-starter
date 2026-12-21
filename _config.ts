@@ -20,6 +20,7 @@ import transformImages from "@lumeland/plugin-transform-images";
 import { cssTargets, jsTargets } from "./plugins/browserTargets.ts";
 import cacheBuster from "./plugins/cacheBuster.ts";
 import dropRedundantImages from "./plugins/dropRedundantImages.ts";
+import failOnError from "./plugins/failOnError.ts";
 import formatHtml from "./plugins/formatHtml.ts";
 import imageDimensions from "./plugins/imageDimensions.ts";
 import imageQuality from "./plugins/imageQuality.ts";
@@ -76,6 +77,8 @@ site.use(metas());
 if (!isDev) site.use(cacheBuster());
 if (!isDev && process.env.FORMAT_HTML === "true") site.use(formatHtml());
 else site.use(minifyHTML());
+
+if (!isDev) site.use(failOnError());
 
 /**
  * Helpers (src/_includes/helpers.ts via #helpers)
